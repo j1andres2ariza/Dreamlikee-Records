@@ -5,33 +5,26 @@
     "src": "%23tanstack-start-plugin-adapters",
     "isDynamicEntry": true
   },
-  "C:/Users/recor/OneDrive/Documents/Proyectos/Dreamlikee-Records/src/styles.css": {
-    "file": "assets/styles-D-3pQr8w.css",
-    "src": "C:/Users/recor/OneDrive/Documents/Proyectos/Dreamlikee-Records/src/styles.css"
+  "C:/Users/recor/OneDrive/Documents/Proyectos/Dreamlikee/Dreamlikee-Records/src/styles.css": {
+    "file": "assets/styles-CG4et8td.css",
+    "src": "C:/Users/recor/OneDrive/Documents/Proyectos/Dreamlikee/Dreamlikee-Records/src/styles.css"
   },
-  "_Footer-wehIbejo.js": {
-    "file": "assets/Footer-wehIbejo.js",
+  "_Footer-B6qxZHWC.js": {
+    "file": "assets/Footer-B6qxZHWC.js",
     "name": "Footer",
     "imports": [
-      "_worker-entry-Cw1RKzZk.js",
-      "_router-CJFiHxJz.js"
+      "_worker-entry-CozruLe6.js",
+      "_router-CpxIYBxF.js"
     ],
     "assets": [
       "assets/logod-DfEq9MhS.png"
     ]
   },
-  "_arrow-right-qK5dGhV6.js": {
-    "file": "assets/arrow-right-qK5dGhV6.js",
-    "name": "arrow-right",
-    "imports": [
-      "_Footer-wehIbejo.js"
-    ]
-  },
-  "_mixing-session-Bd8CoeSQ.js": {
-    "file": "assets/mixing-session-Bd8CoeSQ.js",
+  "_mixing-session-C7WLCu2h.js": {
+    "file": "assets/mixing-session-C7WLCu2h.js",
     "name": "mixing-session",
     "imports": [
-      "_Footer-wehIbejo.js"
+      "_Footer-B6qxZHWC.js"
     ],
     "assets": [
       "assets/hero-studio-DViNLYrV.jpg",
@@ -39,24 +32,19 @@
       "assets/mixing-session-DwVkI6qf.jpg"
     ]
   },
-  "_oscar-DqO2b9He.js": {
-    "file": "assets/oscar-DqO2b9He.js",
-    "name": "oscar",
+  "_play-BP_4KYvc.js": {
+    "file": "assets/play-BP_4KYvc.js",
+    "name": "play",
     "imports": [
-      "_Footer-wehIbejo.js"
-    ],
-    "assets": [
-      "assets/joel-YfrR1pHp.jpeg",
-      "assets/romix-CFKDxeCw.jpeg",
-      "assets/oscar-BQ9KGC4V.jpeg"
+      "_Footer-B6qxZHWC.js"
     ]
   },
-  "_router-CJFiHxJz.js": {
-    "file": "assets/router-CJFiHxJz.js",
+  "_router-CpxIYBxF.js": {
+    "file": "assets/router-CpxIYBxF.js",
     "name": "router",
     "isDynamicEntry": true,
     "imports": [
-      "_worker-entry-Cw1RKzZk.js"
+      "_worker-entry-CozruLe6.js"
     ],
     "dynamicImports": [
       "src/routes/servicios.tsx?tsr-split=component",
@@ -66,22 +54,22 @@
       "src/routes/index.tsx?tsr-split=component"
     ],
     "assets": [
-      "assets/styles-D-3pQr8w.css"
+      "assets/styles-CG4et8td.css"
     ]
   },
-  "_users-CtFggzkk.js": {
-    "file": "assets/users-CtFggzkk.js",
+  "_users-DAo8L3Fq.js": {
+    "file": "assets/users-DAo8L3Fq.js",
     "name": "users",
     "imports": [
-      "_Footer-wehIbejo.js"
+      "_Footer-B6qxZHWC.js"
     ]
   },
-  "_worker-entry-Cw1RKzZk.js": {
-    "file": "assets/worker-entry-Cw1RKzZk.js",
+  "_worker-entry-CozruLe6.js": {
+    "file": "assets/worker-entry-CozruLe6.js",
     "name": "worker-entry",
     "dynamicImports": [
       "tanstack-start-manifest:v",
-      "_router-CJFiHxJz.js",
+      "_router-CpxIYBxF.js",
       "node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts",
       "%23tanstack-start-plugin-adapters"
     ]
@@ -92,14 +80,6 @@
     "src": "node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts",
     "isDynamicEntry": true
   },
-  "src/assets/antony.jpeg": {
-    "file": "assets/antony-C5aklJFy.jpeg",
-    "src": "src/assets/antony.jpeg"
-  },
-  "src/assets/bracho.jpeg": {
-    "file": "assets/bracho-Ob8Kly9v.jpeg",
-    "src": "src/assets/bracho.jpeg"
-  },
   "src/assets/hero-studio.jpg": {
     "file": "assets/hero-studio-DViNLYrV.jpg",
     "src": "src/assets/hero-studio.jpg"
@@ -107,10 +87,6 @@
   "src/assets/joel.jpeg": {
     "file": "assets/joel-YfrR1pHp.jpeg",
     "src": "src/assets/joel.jpeg"
-  },
-  "src/assets/layno.jpeg": {
-    "file": "assets/layno-DoBorsY7.jpeg",
-    "src": "src/assets/layno.jpeg"
   },
   "src/assets/logod.png": {
     "file": "assets/logod-DfEq9MhS.png",
@@ -120,10 +96,6 @@
     "file": "assets/mixing-session-DwVkI6qf.jpg",
     "src": "src/assets/mixing-session.jpg"
   },
-  "src/assets/naar.jpeg": {
-    "file": "assets/naar-Bb46EknM.jpeg",
-    "src": "src/assets/naar.jpeg"
-  },
   "src/assets/oscar.jpeg": {
     "file": "assets/oscar-BQ9KGC4V.jpeg",
     "src": "src/assets/oscar.jpeg"
@@ -132,92 +104,78 @@
     "file": "assets/romix-CFKDxeCw.jpeg",
     "src": "src/assets/romix.jpeg"
   },
-  "src/assets/sanjuan.jpeg": {
-    "file": "assets/sanjuan-BGFCPgwO.jpeg",
-    "src": "src/assets/sanjuan.jpeg"
-  },
   "src/assets/studio-booth.jpg": {
     "file": "assets/studio-booth-CSGynyJJ.jpg",
     "src": "src/assets/studio-booth.jpg"
   },
-  "src/assets/supremo.jpeg": {
-    "file": "assets/supremo-CfhDPWep.jpeg",
-    "src": "src/assets/supremo.jpeg"
-  },
   "src/routes/artistas.tsx?tsr-split=component": {
-    "file": "assets/artistas-CZ9gyW6F.js",
+    "file": "assets/artistas-D9H9Teou.js",
     "name": "artistas",
     "src": "src/routes/artistas.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_worker-entry-Cw1RKzZk.js",
-      "_router-CJFiHxJz.js",
-      "_Footer-wehIbejo.js",
-      "_oscar-DqO2b9He.js",
-      "_arrow-right-qK5dGhV6.js"
-    ],
-    "assets": [
-      "assets/layno-DoBorsY7.jpeg",
-      "assets/sanjuan-BGFCPgwO.jpeg",
-      "assets/naar-Bb46EknM.jpeg",
-      "assets/antony-C5aklJFy.jpeg",
-      "assets/bracho-Ob8Kly9v.jpeg",
-      "assets/supremo-CfhDPWep.jpeg"
+      "_worker-entry-CozruLe6.js",
+      "_router-CpxIYBxF.js",
+      "_Footer-B6qxZHWC.js",
+      "_play-BP_4KYvc.js"
     ]
   },
   "src/routes/contacto.tsx?tsr-split=component": {
-    "file": "assets/contacto-DrMwGby1.js",
+    "file": "assets/contacto-Dpzamls7.js",
     "name": "contacto",
     "src": "src/routes/contacto.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_worker-entry-Cw1RKzZk.js",
-      "_Footer-wehIbejo.js",
-      "_router-CJFiHxJz.js"
+      "_worker-entry-CozruLe6.js",
+      "_Footer-B6qxZHWC.js",
+      "_router-CpxIYBxF.js"
     ]
   },
   "src/routes/estudio.tsx?tsr-split=component": {
-    "file": "assets/estudio-C7AA9Oc7.js",
+    "file": "assets/estudio-Blin4qhB.js",
     "name": "estudio",
     "src": "src/routes/estudio.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_worker-entry-Cw1RKzZk.js",
-      "_Footer-wehIbejo.js",
-      "_mixing-session-Bd8CoeSQ.js",
-      "_router-CJFiHxJz.js"
+      "_worker-entry-CozruLe6.js",
+      "_Footer-B6qxZHWC.js",
+      "_mixing-session-C7WLCu2h.js",
+      "_router-CpxIYBxF.js"
     ]
   },
   "src/routes/index.tsx?tsr-split=component": {
-    "file": "assets/index-DJ9-4TXf.js",
+    "file": "assets/index-BOVNtJQy.js",
     "name": "index",
     "src": "src/routes/index.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_worker-entry-Cw1RKzZk.js",
-      "_router-CJFiHxJz.js",
-      "_Footer-wehIbejo.js",
-      "_mixing-session-Bd8CoeSQ.js",
-      "_oscar-DqO2b9He.js",
-      "_arrow-right-qK5dGhV6.js",
-      "_users-CtFggzkk.js"
+      "_worker-entry-CozruLe6.js",
+      "_router-CpxIYBxF.js",
+      "_Footer-B6qxZHWC.js",
+      "_mixing-session-C7WLCu2h.js",
+      "_users-DAo8L3Fq.js",
+      "_play-BP_4KYvc.js"
+    ],
+    "assets": [
+      "assets/joel-YfrR1pHp.jpeg",
+      "assets/oscar-BQ9KGC4V.jpeg",
+      "assets/romix-CFKDxeCw.jpeg"
     ]
   },
   "src/routes/servicios.tsx?tsr-split=component": {
-    "file": "assets/servicios-BGH17sGe.js",
+    "file": "assets/servicios-Cf3Ikhry.js",
     "name": "servicios",
     "src": "src/routes/servicios.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_worker-entry-Cw1RKzZk.js",
-      "_router-CJFiHxJz.js",
-      "_Footer-wehIbejo.js",
-      "_users-CtFggzkk.js",
-      "_arrow-right-qK5dGhV6.js"
+      "_worker-entry-CozruLe6.js",
+      "_router-CpxIYBxF.js",
+      "_Footer-B6qxZHWC.js",
+      "_users-DAo8L3Fq.js"
     ]
   },
   "tanstack-start-manifest:v": {
-    "file": "assets/_tanstack-start-manifest_v-DatZ_RQz.js",
+    "file": "assets/_tanstack-start-manifest_v-CkfG505f.js",
     "name": "_tanstack-start-manifest_v",
     "src": "tanstack-start-manifest:v",
     "isDynamicEntry": true
@@ -228,7 +186,7 @@
     "src": "virtual:cloudflare/worker-entry",
     "isEntry": true,
     "imports": [
-      "_worker-entry-Cw1RKzZk.js"
+      "_worker-entry-CozruLe6.js"
     ]
   }
 }

@@ -1,9 +1,9 @@
-import { h, a2 } from "./assets/worker-entry-Cw1RKzZk.js";
+import { i, a4 } from "./assets/worker-entry-CozruLe6.js";
 import "node:events";
 import "node:async_hooks";
 import "node:stream/web";
 import "node:stream";
 export {
-  h as createServerEntry,
-  a2 as default
+  i as createServerEntry,
+  a4 as default
 };
