@@ -31,7 +31,7 @@ function Index() {
         onPause={() => setIsPlaying(false)}
         onEnded={() => setIsPlaying(false)}
       >
-        <source src="/music/layno.mp3" type="audio/mpeg" />
+        <source src="/music/antony.mp3" type="audio/mpeg" />
       </audio>
 
       {/* Hero */}
